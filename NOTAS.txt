@@ -1,0 +1,13 @@
+-  terminar controllers/ (reserva_habitacion)
+
+- En App_FastAPI en models tenia ReservaWithRooms_model.py
+que era para agrupar el id de usuario con las habitaciones
+
+- Revisar a detalle jwt_utils.py y activar lo de 
+dependencias para seguridad de rutas
+
+- Revisar a detalle mailer_utils.py, cear una buena 
+estructura de correo y gestionar donde mas se puede agregar 
+la funcion para enviarlo
+
+- Revisar auth_controller.py su funcionamiento
